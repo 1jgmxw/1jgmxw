@@ -1,6 +1,6 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a1a&height=220&section=header&text=1jgmxw&fontColor=e4e4e7&fontSize=70&fontAlignY=38&animation=fadeIn&desc=web%20%E2%80%A2%20blockchain%20%E2%80%A2%20dark%20side&descAlignY=58&descSize=18&descColor=71717a" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:1a1a1a&height=220&section=header&text=1jgmxw&fontColor=e4e4e7&fontSize=70&fontAlignY=45&animation=fadeIn" width="100%"/>
 </p>
 
 <!-- Digitação animada -->
