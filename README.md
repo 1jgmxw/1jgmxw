@@ -49,11 +49,6 @@
 
 ---
 
-### 🐍 A cobra das contribuições
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/1jgmxw/1jgmxw/output/github-snake-dark.svg" alt="snake animation"/>
-</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=1jgmxw&color=6d28d9&style=for-the-badge&label=VISITANTES"/>
