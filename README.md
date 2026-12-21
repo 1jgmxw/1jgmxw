@@ -56,5 +56,4 @@
 
 <!-- Rodapé -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b0764,50:1a0326,100:000000&height=120&section=footer" width="100%"/>
 </p>
